@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Kennedy Thuranira - Software Developer & QU QE Engineer specializing in robust, scalable solutions">
+    <meta property="og:title" content="Kennedy Thuranira — Software Developer & QU QE Engineer">
+    <meta property="og:description" content="Versatile software developer and quality engineer focused on robust, scalable solutions">
+    <meta property="og:type" content="website">
+    <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap">
+    <link rel="stylesheet" href="styles.css">
+    <title>Kennedy Thuranira — Software Developer & QA QE Engineer</title>
+</head>
+<body>
+    <header>
+        <nav>
+            <a href="#main">KT</a>
+            <button aria-label="Toggle theme">🌓</button>
+        </nav>
+    </header>
+
+    <main>
+        <section id="hero">
+            <div>
+                <h1>Kennedy Thuranira</h1>
+                <p>Software Developer • QU QE Engineer • Creative Developer</p>
+                <p>Building robust, scalable solutions with a focus on quality and user experience</p>
+                <div>
+                    <a href="my resume.pdf" download>
+                        <span>📄</span>
+                        Download Resume
+                    </a>
+                    <a href="#projects">
+                        <span>💼</span>
+                        View Projects
+                    </a>
+                </div>
+            </div>
+            <figure>
+                <img src="images folder/pic.jpg" 
+                     alt="Portrait of Kennedy Thuranira" 
+                     width="300" 
+                     height="300">
+            </figure>
+        </section>
+
+        <section id="about" class="about container">
+            <h2>About Me</h2>
+            <div class="about-content">
+                <p>Versatile software developer and quality engineer focused on robust, scalable solutions across web and mobile platforms with an emphasis on performance and user experience.</p>
+                <p>I combine technical expertise with a passion for quality, ensuring that every project meets the highest standards of reliability and user satisfaction.</p>
+            </div>
+        </section>
+
+        <section id="skills" class="skills container">
+            <h2>Skills</h2>
+            <div class="skills-grid">
+                <div class="skill-category">
+                    <h3>Programming Languages</h3>
+                    <div class="skill-list">
+                        <div class="skill-item" data-level="95">
+                            <span class="skill-name">JavaScript</span>
+                            <div class="skill-bar"></div>
+                        </div>
+                        <div class="skill-item" data-level="90">
+                            <span class="skill-name">TypeScript</span>
+                            <div class="skill-bar"></div>
+                        </div>
+                        <div class="skill-item" data-level="85">
+                            <span class="skill-name">Python</span>
+                            <div class="skill-bar"></div>
+                        </div>
+                    </div>
+                </div>
+                <div class="skill-category">
+                    <h3>Frameworks & Tools</h3>
+                    <div class="skill-list">
+                        <div class="skill-item" data-level="90">
+                            <span class="skill-name">React</span>
+                            <div class="skill-bar"></div>
+                        </div>
+                        <div class="skill-item" data-level="85">
+                            <span class="skill-name">Node.js</span>
+                            <div class="skill-bar"></div>
+                        </div>
+                        <div class="skill-item" data-level="80">
+                            <span class="skill-name">Next.js</span>
+                            <div class="skill-bar"></div>
+                        </div>
+                    </div>
+                </div>
+                <div class="skill-category">
+                    <h3>QA/Automation</h3>
+                    <div class="skill-list">
+                        <div class="skill-item" data-level="95">
+                            <span class="skill-name">Selenium</span>
+                            <div class="skill-bar"></div>
+                        </div>
+            </section>
+
+            <section id="projects">
+                <h2>Projects</h2>
+                <div>
+                    <button data-filter="all">All</button>
+                    <button data-filter="web">Web Apps</button>
+                </div>
+                <div>
+                    <article>
+                        <img src="images folder/online.jpeg" alt="E-commerce web app screenshot">
+                        <div>
+                            <h3>E-commerce Platform</h3>
+                            <p>A full-featured e-commerce solution with Stripe integration</p>
+                            <div>
+                                <span>React</span>
+                                <span>Node.js</span>
+                                <span>Stripe</span>
+                            </div>
+                            <div>
+                                <a href="#">Live Demo</a>
+                                <a href="https://github.com/Kennedy-debug/online-shop.git">Repository</a>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+            </section>
+
+            <section id="experience">
+                <h2>Experience</h2>
+                <div>
+                    <div>
+                        <h3>Senior QU QE Engineer</h3>
+                        <p>Tech Innovation Corp</p>
+                        <ul>
+                            <li>Led quality assurance initiatives for enterprise applications</li>
+                            <li>Developed and maintained automated test frameworks</li>
+                            <li>Mentored junior team members in QA best practices</li>
+                        </ul>
+                    </div>
+                    <div>
+                        <h3>Software Developer</h3>
+                        <p>Digital Solutions Inc</p>
+                        <ul>
+                            <li>Developed full-stack web applications using modern technologies</li>
+                            <li>Implemented CI/CD pipelines and testing strategies</li>
+                            <li>Collaborated with cross-functional teams to deliver high-quality solutions</li>
+                        </ul>
+                    </div>
+                </div>
+            </section>
+
+            <section id="education">
+                <h2>Education</h2>
+                <div>
+                    <h3>Computer Science</h3>
+                    <p>MNP</p>
+                </div>
+            </section>
+
+            <section id="contact">
+                <h2>Get in Touch</h2>
+                <div>
+                    <form id="contact-form">
+                        <div>
+                            <label for="name">Name</label>
+                            <input type="text" id="name" name="name" required>
+                        </div>
+                        <div>
+                            <label for="email">Email</label>
+                            <input type="email" id="email" name="email" required>
+                        </div>
+                        <div>
+                            <label for="message">Message</label>
+                            <textarea id="message" name="message" required></textarea>
+                        </div>
+                        <button type="submit">Send Message</button>
+                    </form>
+                    <div>
+                        <a href="mailto:kennedythura217@gmail.com">📧 Email</a>
+                        <a href="https://www.linkedin.com/in/kennedy-thuranira-7821051a7" target="_blank" rel="noopener">💼 LinkedIn</a>
+                        <a href="https://github.com/kennedy-debug" target="_blank" rel="noopener">🔧 GitHub</a>
+                    </div>
+                </div>
+            </section>
+        </main>
+
+        <footer>
+            <div>
+                <p>&copy; Kennedy Thuranira. All rights reserved.</p>
+                <nav>
+                    <a href="#about">About</a>
+                    <a href="#projects">Projects</a>
+                    <a href="#contact">Contact</a>
+                </nav>
+            </div>
+        </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@3/dist/email.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
